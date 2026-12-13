@@ -492,6 +492,18 @@ ul {
   background-color: #fff;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 #fname {
   margin-top: 3.25rem;
 }
@@ -940,11 +952,12 @@ form {
   #about {
     display: flex;
     flex-direction: row;
-    height: 57.75rem;
+    height: auto;
     background-color: #fff;
     margin-top: 7rem;
     border-top-right-radius: 10em;
     gap: 5em;
+    padding-bottom: 4rem;
   }
 
   main {
@@ -1266,7 +1279,7 @@ form {
 
   .contact {
     background-color: #fff;
-    margin-top: -18.5rem;
+    margin-top: 0;
   }
 
   #fname {
@@ -1486,7 +1499,7 @@ form {
     display: flex;
     flex-direction: column;
     margin-top: 4em;
-    height: 14.9375em;
+    height: auto;
     margin-left: 0;
     align-items: flex-start;
   }

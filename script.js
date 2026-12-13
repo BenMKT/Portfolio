@@ -37,19 +37,19 @@ const worksection = [
     skills: ['Jest', 'Next.js', 'Tailwind', 'NextAuth', 'TypeScript'],
   },
   {
-    class: 'grid-item1 grid-item3 tonic description',
-    snapshoot: 'images/BudgetApp Screenshot1.png',
-    Tonic: 'Smart Budget App',
-    offer: ['FINANCE', 'Full Stack Dev', '2023'],
+    class: 'grid-item1 tonic description',
+    snapshoot: 'images/Airline.png',
+    Tonic: 'AI Airline Operations System',
+    offer: ['AIRLINE', 'Full Stack Dev', '2026'],
     description:
-      'A personal finance platform that delivers 20%+ gains in budgeting accuracy through automated transaction categorization and 95% test-backed coverage to ensure reliability, maintainability, and confidence in user-facing workflows.',
+      'Engineered an AI-powered airline operations management system that automates flight reporting, reducing manual data processing by up to 70%. The system improves operational visibility by 80% through real time analytics, live flight tracking, and instant access to safety and compliance resources.',
     descriptionpop1:
-      'A budget management platform developed with Ruby on Rails, PostgreSQL, and  deployed on Render. It features automated transaction categorization and robust role-based access control via Devise and CanCanCan. The codebase is backed by RSpec and Capybara tests, achieving 95% coverage to ensure reliability, maintainability, and confidence in user-facing workflows.',
+      'Engineered an intelligent airline operations portal leveraging AI-driven analytics, live flight tracking, and integrated operational databases to automate flight reporting and reduce manual data processing by up to 70%. The platform improves operational visibility by 80% while providing instant access to safety procedures, compliance manuals, and real-time performance insights for faster decision-making across ground operations teams.',
     liveversion: 'images/Icon.png',
-    liveLink: 'https://smartbudgetapp-v1wv.onrender.com/',
+    liveLink: 'https://airline-ops.vercel.app/',
     source: 'images/Vector.png',
-    sourceLink: 'https://github.com/BenMKT/Budget-App',
-    skills: ['Rspec', 'Devise', 'PostgreSQL', 'CanCanCan', 'Ruby on Rails'],
+    sourceLink: 'https://github.com/BenMKT/airline-ops',
+    skills: ['React', 'Next.js', 'Tailwind', 'TypeScript', 'OpenAI API'],
   },
   {
     class: 'grid-item1 stories',
@@ -73,19 +73,19 @@ const worksection = [
     ],
   },
   {
-    class: 'grid-item1 tonic description',
-    snapshoot: 'images/Space Travellers Hub.png',
-    Tonic: 'Space Travelers Hub',
-    offer: ['TRAVEL', 'Front End Dev', '2023'],
+    class: 'grid-item1 grid-item3 tonic description',
+    snapshoot: 'images/BudgetApp Screenshot1.png',
+    Tonic: 'Smart Budget App',
+    offer: ['FINANCE', 'Full Stack Dev', '2023'],
     description:
-      "A dynamic space exploration platform that integrates SpaceX's live API to offer real-time booking for commercial and scientific space travel services, enhancing user engagement by 65% and streamlining booking workflows by 50%.",
+      'A personal finance platform that delivers 20%+ gains in budgeting accuracy through automated transaction categorization and 95% test-backed coverage to ensure reliability, maintainability, and confidence in user-facing workflows.',
     descriptionpop1:
-      "Developed through pair programming, Space Travelers' Hub is a single-page React application powered by Redux Toolkit and RTK Query for efficient state management and API consumption. Built with Vite for rapid development and optimized bundling, the platform interfaces with the SpaceX REST API to enable users to browse and reserve rockets and missions. Bookings are managed in a centralized Redux store, ensuring consistent state across views. The codebase is rigorously tested with Vitest to maintain reliability and confidence in user interactions.",
+      'A budget management platform developed with Ruby on Rails, PostgreSQL, and  deployed on Render. It features automated transaction categorization and robust role-based access control via Devise and CanCanCan. The codebase is backed by RSpec and Capybara tests, achieving 95% coverage to ensure reliability, maintainability, and confidence in user-facing workflows.',
     liveversion: 'images/Icon.png',
-    liveLink: 'https://guileless-halva-645039.netlify.app/',
+    liveLink: 'https://smartbudgetapp-v1wv.onrender.com/',
     source: 'images/Vector.png',
-    sourceLink: 'https://github.com/BenMKT/Space-Travelers-Hub',
-    skills: ['CSS3', 'React', 'Redux', 'Vitest', 'JavaScript'],
+    sourceLink: 'https://github.com/BenMKT/Budget-App',
+    skills: ['Rspec', 'Devise', 'PostgreSQL', 'CanCanCan', 'Ruby on Rails'],
   },
 ];
 
@@ -223,114 +223,37 @@ const livebtn = document.querySelectorAll('#liveLink');
 const cancelbtn = document.querySelectorAll('.closepopup');
 const overlay = document.getElementById('overlay');
 
-seabtn[0].addEventListener('click', () => {
-  const popup0 = document.querySelector('.popup0');
-  popup0.classList.add('active');
-  overlay.classList.add('active');
-});
-
-function close(popup0) {
-  if (popup0 == null) return;
-  popup0.classList.remove('active');
+const closePopup = (popup) => {
+  if (popup == null) return;
+  popup.classList.remove('active');
   overlay.classList.remove('active');
-}
+};
 
-cancelbtn.forEach((button) => {
-  button.addEventListener('click', () => {
-    const popup0 = button.closest('.popup0');
-    close(popup0);
+worksection.forEach((project, index) => {
+  seabtn[index].addEventListener('click', () => {
+    document.querySelector(`.popup${index}`).classList.add('active');
+    overlay.classList.add('active');
+  });
+
+  sourcebtn[index].addEventListener('click', (event) => {
+    if (!project.sourceLink) {
+      event.preventDefault();
+      showTooltip(
+        'Repository is private due to NDA. Please contact me for access.',
+        event.target,
+      );
+      return;
+    }
+    window.open(project.sourceLink, '_blank');
+  });
+
+  livebtn[index].addEventListener('click', () => {
+    window.open(project.liveLink, '_blank');
   });
 });
 
-sourcebtn[0].addEventListener('click', (e) => {
-  e.preventDefault();
-  showTooltip(
-    'Repository is private due to NDA. Please contact me for access.',
-    e.target,
-  );
-});
-
-livebtn[0].addEventListener('click', () => {
-  window.open(`${worksection[0].liveLink}`, '_blank');
-});
-
-seabtn[1].addEventListener('click', () => {
-  const popup1 = document.querySelector('.popup1');
-  popup1.classList.add('active');
-  overlay.classList.add('active');
-});
-
-function close1(popup1) {
-  if (popup1 == null) return;
-  popup1.classList.remove('active');
-  overlay.classList.remove('active');
-}
-
 cancelbtn.forEach((button) => {
   button.addEventListener('click', () => {
-    const popup1 = button.closest('.popup1');
-    close1(popup1);
+    closePopup(button.closest('.popup0, .popup1, .popup2, .popup3'));
   });
-});
-
-sourcebtn[1].addEventListener('click', () => {
-  window.open(`${worksection[1].sourceLink}`, '_blank');
-});
-
-livebtn[1].addEventListener('click', () => {
-  window.open(`${worksection[1].liveLink}`, '_blank');
-});
-
-seabtn[2].addEventListener('click', () => {
-  const popup2 = document.querySelector('.popup2');
-  popup2.classList.add('active');
-  overlay.classList.add('active');
-});
-
-function close2(popup2) {
-  if (popup2 == null) return;
-  popup2.classList.remove('active');
-  overlay.classList.remove('active');
-}
-
-cancelbtn.forEach((button) => {
-  button.addEventListener('click', () => {
-    const popup2 = button.closest('.popup2');
-    close2(popup2);
-  });
-});
-
-sourcebtn[2].addEventListener('click', () => {
-  window.open(`${worksection[2].sourceLink}`, '_blank');
-});
-
-livebtn[2].addEventListener('click', () => {
-  window.open(`${worksection[2].liveLink}`, '_blank');
-});
-
-seabtn[3].addEventListener('click', () => {
-  const popup3 = document.querySelector('.popup3');
-  popup3.classList.add('active');
-  overlay.classList.add('active');
-});
-
-function close3(popup3) {
-  if (popup3 == null) return;
-  popup3.classList.remove('active');
-  overlay.classList.remove('active');
-}
-
-cancelbtn.forEach((button) => {
-  button.addEventListener('click', () => {
-    const popup3 = button.closest('.popup3');
-    close3(popup3);
-  });
-});
-
-sourcebtn[3].addEventListener('click', () => {
-  window.open(`${worksection[3].sourceLink}`, '_blank');
-});
-
-livebtn[3].addEventListener('click', () => {
-  window.open(`${worksection[3].liveLink}`, '_blank');
 });
