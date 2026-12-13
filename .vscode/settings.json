@@ -7,5 +7,9 @@
   "editor.formatOnType": true,
   "turboConsoleLog.quote": "\"",
   "prettier.singleQuote": false,
-  "javascript.preferences.quoteStyle": "single"
+  "js/ts.preferences.quoteStyle": "single",
+  "sonarlint.connectedMode.project": {
+    "connectionId": "benmkt",
+    "projectKey": "BenMKT_Portfolio"
+  }
 }

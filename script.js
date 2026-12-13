@@ -37,19 +37,19 @@ const worksection = [
     skills: ['Jest', 'Next.js', 'Tailwind', 'NextAuth', 'TypeScript'],
   },
   {
-    class: 'grid-item1 grid-item3 tonic description',
-    snapshoot: 'images/BudgetApp Screenshot1.png',
-    Tonic: 'Smart Budget App',
-    offer: ['FINANCE', 'Full Stack Dev', '2023'],
+    class: 'grid-item1 tonic description',
+    snapshoot: 'images/Airline.png',
+    Tonic: 'AI Airline Operations System',
+    offer: ['AIRLINE', 'Full Stack Dev', '2026'],
     description:
-      'A personal finance platform that delivers 20%+ gains in budgeting accuracy through automated transaction categorization and 95% test-backed coverage to ensure reliability, maintainability, and confidence in user-facing workflows.',
+      'Engineered an AI-powered airline operations management system that automates flight reporting, reducing manual data processing by up to 70%. The system improves operational visibility by 80% through real time analytics, live flight tracking, and instant access to safety and compliance resources.',
     descriptionpop1:
-      'A budget management platform developed with Ruby on Rails, PostgreSQL, and  deployed on Render. It features automated transaction categorization and robust role-based access control via Devise and CanCanCan. The codebase is backed by RSpec and Capybara tests, achieving 95% coverage to ensure reliability, maintainability, and confidence in user-facing workflows.',
+      'Engineered an AI-powered airline Ground Operations Management System that combines flight reporting, operational analytics, live flight tracking, safety management, and compliance resources into a unified digital operations control center. The platform is designed to reduce manual reporting effort by up to 70%, improve decision making speed by 60%, and increase operational visibility and safety awareness across ground handling teams through real time insights and instant access to aviation procedures and manuals.',
     liveversion: 'images/Icon.png',
-    liveLink: 'https://smartbudgetapp-v1wv.onrender.com/',
+    liveLink: 'https://airline-ops.vercel.app/',
     source: 'images/Vector.png',
-    sourceLink: 'https://github.com/BenMKT/Budget-App',
-    skills: ['Rspec', 'Devise', 'PostgreSQL', 'CanCanCan', 'Ruby on Rails'],
+    sourceLink: 'https://github.com/BenMKT/airline-ops',
+    skills: ['React', 'Next.js', 'Tailwind', 'TypeScript', 'OpenAI API'],
   },
   {
     class: 'grid-item1 stories',
@@ -73,19 +73,19 @@ const worksection = [
     ],
   },
   {
-    class: 'grid-item1 tonic description',
-    snapshoot: 'images/Space Travellers Hub.png',
-    Tonic: 'Space Travelers Hub',
-    offer: ['TRAVEL', 'Front End Dev', '2023'],
+    class: 'grid-item1 grid-item3 tonic description',
+    snapshoot: 'images/BudgetApp Screenshot1.png',
+    Tonic: 'Smart Budget App',
+    offer: ['FINANCE', 'Full Stack Dev', '2023'],
     description:
-      "A dynamic space exploration platform that integrates SpaceX's live API to offer real-time booking for commercial and scientific space travel services, enhancing user engagement by 65% and streamlining booking workflows by 50%.",
+      'A personal finance platform that delivers 20%+ gains in budgeting accuracy through automated transaction categorization and 95% test-backed coverage to ensure reliability, maintainability, and confidence in user-facing workflows.',
     descriptionpop1:
-      "Developed through pair programming, Space Travelers' Hub is a single-page React application powered by Redux Toolkit and RTK Query for efficient state management and API consumption. Built with Vite for rapid development and optimized bundling, the platform interfaces with the SpaceX REST API to enable users to browse and reserve rockets and missions. Bookings are managed in a centralized Redux store, ensuring consistent state across views. The codebase is rigorously tested with Vitest to maintain reliability and confidence in user interactions.",
+      'A budget management platform developed with Ruby on Rails, PostgreSQL, and  deployed on Render. It features automated transaction categorization and robust role-based access control via Devise and CanCanCan. The codebase is backed by RSpec and Capybara tests, achieving 95% coverage to ensure reliability, maintainability, and confidence in user-facing workflows.',
     liveversion: 'images/Icon.png',
-    liveLink: 'https://guileless-halva-645039.netlify.app/',
+    liveLink: 'https://smartbudgetapp-v1wv.onrender.com/',
     source: 'images/Vector.png',
-    sourceLink: 'https://github.com/BenMKT/Space-Travelers-Hub',
-    skills: ['CSS3', 'React', 'Redux', 'Vitest', 'JavaScript'],
+    sourceLink: 'https://github.com/BenMKT/Budget-App',
+    skills: ['Rspec', 'Devise', 'PostgreSQL', 'CanCanCan', 'Ruby on Rails'],
   },
 ];
 

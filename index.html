@@ -11,6 +11,8 @@
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+      integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN"
+      crossorigin="anonymous"
     />
     <title>Benson Portfolio</title>
   </head>
@@ -47,12 +49,12 @@
         <h1>Hey there! 👋 I'm Benson!</h1>
         <p>
           A versatile Full-Stack Software Engineer proficient in building
-          high-quality, scalable web applications with clean architecture and
-          inclusive design. Explore my featured projects below—each one
-          showcases real-world impact, live demos, and the technologies I use to
+          high quality, scalable web applications with clean architecture and
+          inclusive design. Explore my featured projects below; each one
+          showcasing real world impact, live demos, and the technologies I use to
           bring ideas to life.
           <br /><br />
-          Let's collaborate to build something truly amazing together! 😄✨
+          Let's collaborate to build something truly transformative together! 😄✨
         </p>
         <p class="connect">LET’S CONNECT</p>
         <ul class="headericons">
@@ -89,8 +91,8 @@
           <div class="content">
             <h2>About Myself</h2>
             <p>
-              I'm a results-driven software engineer with a focus on building
-              scalable, accessible web applications using Rails, JavaScript,
+      I'm a results driven full-stack software engineer with a focus on building
+              scalable, accessible web applications using AI, Rails, JavaScript,
               TypeScript, Next.js, and React. I thrive on solving complex
               problems and delivering impactful digital solutions. I'm always
               excited to collaborate on new ventures!
@@ -118,7 +120,7 @@
             </li>
           </ul>
           <a
-            href="https://docs.google.com/document/d/1XErRUeEXOw56HIF-mAH9DAor96zfKirdWwY8CkrouBA/edit?usp=sharing"
+            href="https://drive.google.com/file/d/10sK9W_GO9Gad4Ok1sUjL8dEr8MhDB-HC/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             ><button type="button">Get my resume</button></a
@@ -332,24 +334,29 @@
           to life!
         </p>
         <form action="https://formspree.io/f/xpzeyzyd" method="post">
-          <label for="fname"
-            ><input
+          <label for="fname">
+            <span class="visually-hidden">Full Name</span>
+            <input
               type="text"
               name="userName"
               id="fname"
               maxlength="30"
               placeholder="Full Name"
               required
-          /></label>
-          <label for="email"
-            ><input
+            />
+          </label>
+          <label for="email">
+            <span class="visually-hidden">Email</span>
+            <input
               type="email"
               id="email"
               name="userEmail"
               placeholder="Email"
               required
-          /></label>
+            />
+          </label>
           <label for="messages">
+            <span class="visually-hidden">Message</span>
             <textarea
               name="message"
               maxlength="500"
