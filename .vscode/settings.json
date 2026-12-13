@@ -8,8 +8,4 @@
   "turboConsoleLog.quote": "\"",
   "prettier.singleQuote": false,
   "js/ts.preferences.quoteStyle": "single",
-  "sonarlint.connectedMode.project": {
-    "connectionId": "benmkt",
-    "projectKey": "BenMKT_Portfolio"
-  }
 }
